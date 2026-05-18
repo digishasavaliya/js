@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>events</title>
+</head>
+<body>
+     <h2>amazing image</h2>
+     <div>
+        <ul id="images">
+            <li><img src="  " alt=""></li>
+
+        </ul>
+     </div>
+</body>
+<script>
+    //event sequnence ma excute thy
+    //html ma onclink thi events add thy
+
+    //js ma :
+    //1.document.getElementById(id/class).onclick=functin(){} //a type feature ocha ape
+    //2.document.getElementById(id/class).addEventListener('click',function(/*event object  tema broswer and environment event male conslose log kari ne*/){//code},true/falue/*by default false*/)
+   
+
+   //type,timestamp,defaultprevented
+   //target,toElement, srcElement,currectTarget,
+   //clientX,clientY,screenX,screenY
+   //altkey,ctrlkey,shiftkey,keycode
+
+
+   //event propegation 
+   //2 
+   //1. event public
+   //2.event capturing
+   //most of event public use thy
+   // event public hoi tyre menas k false hoi tyre te bubbling kare means ke je element andar hoi te pela thy ex: div-ul-li to pela je content li ma hase te excute thy then ul and then div
+   //jyre event capturing atle true  hoi tyre top to bottem hoi atle div then ul then li
+    //e.stoppropegation()=tyre event bubblie thy ne upar na elemnet upar no jay
+    //e.preventdefault()
+    //e.terget.parentNOde removechild baki
+
+</script>
+</html>

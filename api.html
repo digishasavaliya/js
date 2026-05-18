@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //xml https request 
+    //ajax
+    //readystate nu dpcumention vachavu
+    const requestUrl='https://api.github.com/users/hiteshchoudhary'
+    const xhr=new XMLHttpRequest()//XMLHttp= a ek method chhe and ano new object banvo pade
+    xhr.open('GET',requestUrl)//open() function pase 2 parameter hoi ek method //get post payload// and ek string jene api joti hoi teni url
+    xhr.onreadystatechange=function(){
+        console.log(xhr.readyState) 
+        if(xhr.readyState===4)
+    {
+        const data=JSON.parse(this.responseText)//api mathi je data ave te string ma tene json ma convert karva pade
+       /// console.log(data.followers)
+    }
+    }
+    
+
+    xhr.send() //open ne call karva mate
+</script>
+</html>

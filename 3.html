@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const div=document.createElement('div');
+    console.log(div);
+    div.className="main"
+    div.id=Math.round((Math.random()*10+1))
+    div.setAttribute('title','this is a div')// te value ne direct set kare
+    div.style.backgroundColor="purple"
+    div.style.padding="20px"
+    //div.innerText="this is created using js"//innertext value ne lave ne paci set kare 
+   const addText= document.createTextNode('hello world')// text node create kare
+   div.appendChild(addText)// text node ne div ma add kare
+  
+    document.body.appendChild(div)// div ne body ma add kare
+
+</script>
+</html>

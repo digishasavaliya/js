@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <ul class="language">
+     <li>javascript</li>    
+    </ul>
+</body>
+<script>
+    function addLanguage(langname)
+    {
+        const li=document.createElement(`li`);
+        li.innerHTML=`${langname}`;
+        document.querySelector(`.language`).appendChild(li);
+    }
+    addLanguage('python');
+    addLanguage('java');
+
+    function addoptiolanguage(langname)
+    {
+        const li=document.createElement(`li`);
+        li.appendChild(document.createTextNode(langname));
+        document.querySelector(`.language`).appendChild(li);
+    }
+    addoptiolanguage('c++');
+    addoptiolanguage('ruby');
+
+    // innerhtml karta appemd child a best option che 
+
+    // edit
+    const secondlang=document.querySelector("li:nth-child(2)")
+    //secondlang.innerHTML="Modified Language"
+    const newli=document.createElement('li');
+    newli.textContent="Modified Language"
+    secondlang.replaceWith(newli);
+
+    //edit
+    const firstlang=document.querySelector("li:first-child")
+    firstlang.outerHTML="<li>First Language</li>"
+
+    //remove
+    const lastlang=document.querySelector("li:last-child")
+    lastlang.remove();
+     
+</script>
+</html>
